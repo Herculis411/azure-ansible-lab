@@ -1,0 +1,25 @@
+# Terraform state — contains resource details and credentials
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+tfplan
+*.plan
+
+# SSH private keys — never commit these
+*.pem
+*.key
+id_rsa
+id_rsa_azure
+id_ed25519
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+inventory.ini
